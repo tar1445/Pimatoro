@@ -87,3 +87,34 @@ h1, h2, h3, .navbar-brand {
   color: var(--pim-dark);
   opacity: 0.5;
 }
+
+
+.font-titulo {
+  font-family: 'DM Serif Display', serif;
+}
+
+.bg-celeste {
+  background-color: var(--pim-celeste);
+}
+
+.bg-gris {
+  background-color: var(--pim-gris);
+}
+
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+
+.tarjeta-hover:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
