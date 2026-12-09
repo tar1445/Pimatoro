@@ -2,150 +2,137 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pimatoro</title>
-
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="assets/css/style.css">
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIMATORO</title>
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 </head>
 
 <body>
-    <header>
-        <nav class="navbar bg-white border-bottom">
-            <div class="container">
-                <a class="navbar-brand text-indigo fs-3" href="index.html">Pimatoro</a>
-                <a class="btn btn-marron" href="secciones/login.html">Iniciar sesión</a>
-            </div>
+
+  <header>
+
+    <nav class="navbar bg-body-tertiary">
+      <div class="container-fluid d-flex justify-content-around">
+        <a class="navbar-brand">Pimatoro</a>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="Buscar" placeholder="Buscar" aria-label="Buscar" />
+          <button class="btn btn-outline-success" type="submit">Buscar</button>
+        </form>
+        <button type="button" class="btn btn-primary btn-sm">Añadir apuntes</button>
+        <i class="bi bi-person-circle fs-3"></i>
+      </div>
+    </nav>
+
+  </header>
+
+  <main class="d-flex">
+    <aside id="Barra lateral">
+      <div class="d-flex" style="min-height: 100vh">
+        <nav class="offcanvas-lg offcanvas-start d-lg-flex flex-column flex-shrink-0 bg-body border-end"
+          style="width: 260px" tabindex="-1" id="hybridSidebar" aria-labelledby="hybridSidebarLabel">
+          <div class="offcanvas-header border-bottom d-lg-none">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#hybridSidebar"
+              aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body d-lg-flex flex-column p-3">
+            <ul class="nav nav-pills flex-column mb-auto">
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="#inicio"><i
+                    class="bi bi-house-door"></i> </i>Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-calendar-check"></i> </i>Calendario</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-file-earmark-text"></i> </i>Mis
+                  clases</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-people me-2"></i>Comunidad</a></li>
+            </ul>
+          </div>
         </nav>
-    </header>
-    <main>
-        <section class="text-center py-5" id="inicio">
-            <div class="container">
-                <h1 class="display-4 fw-bold">Pimatoro organiza, vos aprendés.</h1>
-                <p class="lead">Una nueva manera de crear, compartir y organizar.</p>
-                <a href="secciones/login.html" class="btn btn-marron btn-lg">Comenzar</a>
+      </div>
+    </aside>
+    <div class="flex-grow-1">
+      <section id="inicio" class="flex-grow-1">
+        <div class="container-fluid py-5 px-4">
+          <div class="row justify-content-between align-items-start">
+            <div class="col">
+              <p class="fw-semibold font-monospace mb-0">Lunes 19 de Octubre</p>
+              <h1 class="display-3 fw-bold">Buenos días, Leia</h1>
+              <p class="text-secondary fs-6">
+                Tu semana está en marcha. Tenes una clase dentro de 1 hora.
+              </p>
             </div>
-        </section>
-
-        <section id="que-es" class="py-5 bg-morado">
-            <div class="container">
-                <h2 class="text-center mb-4">¿Qué es Pimatoro?</h2>
-                <div class="row row-cols-1 row-cols-md-2 g-4">
-                    <div class="col">
-                        <div class="bg-amarillo rounded-4 p-4 h-100">
-                            <h3 class="fw-bold">El problema</h3>
-                            <p>Al empezar la clase se pierde tiempo creando documentos, nombrando archivos, organizando
-                                carpetas o buscando dónde anotar.
-                            </p>
-                        </div>
-
-                    </div>
-
-                    <div class="col">
-                        <div class="bg-marron rounded-4 p-4 h-100 text-papel">
-                            <h3 class="fw-bold">La solución</h3>
-                            <p>Al iniciar sesión, Pimatoro lee tu calendario académico y abre la nota de la clase que
-                                está en curso.
-
-                            </p>
-                        </div>
-
-
-
-                    </div>
-
-
-
-                </div>
-
-
-                <ul class="mt-4 mb-0">
-                    <li>Objetivo 1 · Apuntes dinámicos según el calendario.</li>
-                    <li>Objetivo 2 · Perfil de apuntes para compartir con amigos.</li>
-                </ul>
-            </div> 
-               <section id="como-funciona" class="py-5">
-            <div class="container">
-                <h2 class="text-center mb-4">Cómo funciona</h2>
-                <ol class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3 list-unstyled">
-                    <li class="col">
-                        <div class="bg-white rounded-4 p-3 h-100 shadow-sm">
-                            <p class="font-titulo fs-1 text-indigo mb-1">1</p>
-                            <p class="mb-0">Iniciar sesión</p>
-                        </div>
-                    </li>
-                    <li class="col">
-                        <div class="bg-white rounded-4 p-3 h-100 shadow-sm">
-                            <p class="font-titulo fs-1 text-indigo mb-1">2</p>
-                            <p class="mb-0">Importar calendario</p>
-                        </div>
-                    </li>
-                    <li class="col">
-                        <div class="bg-white rounded-4 p-3 h-100 shadow-sm">
-                            <p class="font-titulo fs-1 text-indigo mb-1">3</p>
-                            <p class="mb-0">Ver «Clase de hoy»</p>
-                        </div>
-                    </li>
-                    <li class="col">
-                        <div class="bg-white rounded-4 p-3 h-100 shadow-sm">
-                            <p class="font-titulo fs-1 text-indigo mb-1">4</p>
-                            <p class="mb-0">Abrir la nota de la clase</p>
-                        </div>
-                    </li>
-                    <li class="col">
-                        <div class="bg-white rounded-4 p-3 h-100 shadow-sm">
-                            <p class="font-titulo fs-1 text-indigo mb-1">5</p>
-                            <p class="mb-0">Escribir</p>
-                        </div>
-                    </li>
-                    <li class="col">
-                        <div class="bg-white rounded-4 p-3 h-100 shadow-sm">
-                            <p class="font-titulo fs-1 text-indigo mb-1">6</p>
-                            <p class="mb-0">Decidir si compartir en tu perfil</p>
-                        </div>
-                    </li>
-                </ol>
-                <p class="bg-amarillo rounded-4 p-3 mt-4 mb-0"><strong>Tarea principal:</strong> llegar a clase y empezar a escribir en pocos toques.</p>
+            <div class="col-auto text-end">
+              <p class="small mb-0">SEM</p>
+              <p class="display-5 fw-bold mb-0">08</p>
             </div>
-        </section>
-
-                <section id="principios" class="py-5 bg-morado">
-            <div class="container">
-                <h2 class="text-center mb-4">Nuestros principios</h2>
-                <div class="row justify-content-center">
-                    <div class="col-md-8 col-lg-6">
-                        <ol class="bg-white rounded-4 shadow-sm p-4 ps-5 fs-5 mb-0">
-                            <li>Cero fricción</li>
-                            <li>El horario manda</li>
-                            <li>Calidez de papel</li>
-                            <li>Colaboración visible</li>
-                            <li>Accesible por defecto</li>
-                        </ol>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="bg-marron text-papel text-center py-4">
-        <div class="container">
-            <p class="mb-1">Diseño y Desarrollo Web · UADE · 2026</p>
-            <p class="small mb-0">Integrantes: Martina Rolón, Pilar Pasos, Rocío Penalva y Tomás Rodríguez</p>
+          </div>
         </div>
-    </footer>
+        <div class="container">
+          <div class="row align-items-center mt-0 p-4 g-3 mx-2 mx-lg-4 bg-secondary-subtle rounded-4">
+            <div class="col-12 col-lg-auto">
+              <p class="mb-0">Ahora sigue</p>
+              <h2 class="mb-0">10:30</h2>
+              <p class="mb-0">— 12:00</p>
+            </div>
+            <div class="col-12 col-lg">
+              <p class="mb-0">Historia del diseño</p>
+              <h2>Vanguardias del siglo XX</h2>
+              <p class="mb-0">Aula B-12 - Profesor de Diseño</p>
+            </div>
+            <div class="col-12 col-lg-auto">
+              <button type="button" class="btn btn-dark text-light">
+                Abrir hoja de hoy
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
 
+      <section id="apuntes">
+        <div class="container py-3">
+          <div class="text-start ms-4 mb-2 mt-3">
+            <h2 class="fs-1 fw-bold">Apuntes recientes</h2>
+          </div>
+        </div>
+        <div class="container">
+          <div class="row">
+            <div class="col-lg mb-3">
+              <div class="card h-100 border-0 shadow">
+                <div class="card-body d-flex flex-column p-4">
+                  <h5 class="card-title">Diseño</h5>
+                  <p class="card-text">El diseño es muy lindo...Seguir apunte.</p>
+                  <a href="#" class="btn btn-secondary stretched-link mt-auto align-self-start">Ir a apunte.</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg mb-3">
+              <div class="card h-100 border-0 shadow">
+                <div class="card-body d-flex flex-column p-4">
+                  <h5 class="card-title">Arte</h5>
+                  <p class="card-text">Walter Gropius funda la escuela en 1919
+                    Unidad entre arte, artesanía y tecnología</p>
+                    <a href="#" class="btn btn-secondary stretched-link mt-auto align-self-start">Ir a apunte.</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg mb-3">
+              <div class="card h-100 border-0 shadow">
+                <div class="card-body d-flex flex-column p-4">
+                  <h5 class="card-title">Arquitectura</h5>
+                  <p class="card-text">La arquitectura en el cine.</p>
+                    <a href="#" class="btn btn-secondary stretched-link mt-auto align-self-start">Ir a apunte.</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
 
-        <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
