@@ -1,0 +1,24 @@
+/* EQUIPO */
+
+Pilar Pasos
+Rol: COMPLETAR (ej: UX Researcher)
+Responsabilidades: COMPLETAR
+
+Rocío Penalva
+Rol: COMPLETAR (ej: Frontend Developer)
+Responsabilidades: COMPLETAR
+
+Tomás Rodriguez
+Rol: COMPLETAR (ej: UI Designer)
+Responsabilidades: COMPLETAR
+
+Martina Rolón
+Rol: COMPLETAR (ej: QA / Documentación)
+Responsabilidades: COMPLETAR
+
+/* PROYECTO */
+
+Nombre: Pimatoro
+Materia: Diseño y Desarrollo Web - UADE
+Año: 2026
+Tecnologías: HTML5, CSS3, Bootstrap 5.3.8, JavaScript
