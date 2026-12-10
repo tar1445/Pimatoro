@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pimatoro · Apunte</title>
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+
+    <header class="d-flex justify-content-between align-items-center border-bottom px-4 py-3">
+        <a href="clases.html" class="text-dark text-decoration-none fw-semibold">
+            <i class="bi bi-arrow-left me-1"></i>Mis clases y apuntes
+        </a>
+       <p class="small text-secondary mb-0 d-none d-md-block">Listo para escribir</p>
+        <a href="comunidad.html" class="btn btn-outline-dark">Compartir</a>
+    </header>
+
+
+
+
+    <main>
+       
+       <div class="bg-dark text-white d-flex flex-wrap justify-content-between align-items-center gap-2 px-4 py-3">
+            <div>
+                <p class="small text-uppercase mb-0">Historia del diseño · Última clase</p>
+                <p class="fs-4 fw-bold mb-0">Vanguardias del siglo XX</p>
+            </div>
+            <p class="mb-0"><i class="bi bi-clock me-1"></i>10:30 — 12:00 · Aula B-12</p>
+        </div>
+
+        
+        <div class="d-flex justify-content-between align-items-center border-bottom px-4 py-2">
+            <div class="d-flex align-items-center gap-2">
+                <select class="form-select form-select-sm w-auto" aria-label="Estilo de texto">
+                    <option>Texto normal</option>
+                    <option>Título</option>
+                </select>
+                <div class="btn-group" role="group" aria-label="Formato del texto">
+                    <button type="button" class="btn btn-light" aria-label="Negrita"><i
+                            class="bi bi-type-bold"></i></button>
+                    <button type="button" class="btn btn-light" aria-label="Cursiva"><i
+                            class="bi bi-type-italic"></i></button>
+                    <button type="button" class="btn btn-light" aria-label="Subrayado"><i
+                            class="bi bi-type-underline"></i></button>
+                    <button type="button" class="btn btn-light" aria-label="Lista"><i
+                            class="bi bi-list-ul"></i></button>
+                    <button type="button" class="btn btn-light" aria-label="Lista numerada"><i
+                            class="bi bi-list-ol"></i></button>
+                </div>
+            </div>
+            <button type="button" class="btn btn-link text-dark text-decoration-none" disabled>
+                <i class="bi bi-stars me-1"></i>Resumir con IA <span class="badge text-bg-secondary">Próximamente</span>
+            </button>
+        </div>
+
+       
+        <div class="bg-body-tertiary py-5">
+            <div class="container">
+                <div class="row">
+                    <article class="col-lg-8 bg-white shadow-sm p-5">
+                        <p class="small text-uppercase fw-bold text-secondary">Documento de clase</p>
+                        <h1 class="display-5">Vanguardias del siglo XX</h1>
+                        <p class="small text-secondary">Historia del Diseño · Prof. Marta Salvatierra</p>
+                        <hr>
+
+                        <section id="ideas" class="mt-4">
+                            <h2>Ideas principales</h2>
+                            <label for="ideas-texto" class="visually-hidden">Ideas principales</label>
+                            <textarea class="form-control border-0 px-0" id="ideas-texto" rows="5"
+                                placeholder="Empezá a escribir las ideas de esta clase..."></textarea>
+                        </section>
+
+                        <div class="border-start border-4 border-primary bg-primary-subtle p-3 my-4 fst-italic">
+                            Anotá las ideas principales durante la clase y completá las notas de la sesión después.
+                        </div>
+
+                        <section id="notas">
+                            <h2>Notas de la sesión</h2>
+                            <label for="notas-texto" class="visually-hidden">Notas de la sesión</label>
+                            <textarea class="form-control border-0 px-0" id="notas-texto" rows="8"
+                                placeholder="Concepto clave, ejemplo comentado en clase..."></textarea>
+                        </section>
+                    </article>
+                    <aside class="col-lg-3 offset-lg-1 mt-4 mt-lg-0">
+                        <p class="small text-uppercase fw-bold text-secondary">En esta nota</p>
+                        <nav aria-label="Secciones de la nota">
+                            <ul class="list-unstyled border-start ps-3">
+                                <li class="mb-2"><a href="#ideas" class="text-dark text-decoration-none">Ideas
+                                        principales</a></li>
+                                <li class="mb-2"><a href="#notas" class="text-dark text-decoration-none">Notas de la
+                                        sesión</a></li>
+                            </ul>
+                        </nav>
+                       
+                        <button type="button" class="btn btn-outline-secondary w-100 mt-3">
+                            <i class="bi bi-plus-lg me-1"></i>Añadir recurso
+                        </button>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
