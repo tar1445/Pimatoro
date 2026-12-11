@@ -24,6 +24,16 @@ h1, h2, h3 {
   color: white;
 }
 
+.bg-marron {
+  background-color: var(--marron);
+}
+
+.btn-amarillo,
+.btn-amarillo:hover {
+  background-color: var(--amarillo);
+  color: var(--marron);
+}
+
 .logo {
   font-family: 'DM Serif Display', serif;
 }
@@ -46,4 +56,13 @@ h1, h2, h3 {
   line-height: 32px;
   text-align: center;
   font-size: 0.75rem;
+}
+
+.nav-pills .nav-link {
+  color: #6c757d;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #e7f0ff;
+  color: #212529;
 }

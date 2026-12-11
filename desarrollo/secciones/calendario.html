@@ -17,18 +17,18 @@
     <header>
 
         <nav class="navbar bg-body-tertiary">
-            <div class="container-fluid d-flex justify-content-around">
+            <div class="container-fluid d-flex justify-content-between">
                 <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hybridSidebar"
                     aria-controls="hybridSidebar" aria-label="Abrir menú">
                     <i class="bi bi-list fs-3"></i>
                 </button>
                 <a class="navbar-brand logo" href="../index.html">Pimatoro</a>
                 <!-- Buscador: es solo de interfaz (prototipo). La búsqueda real necesita un backend y quedó fuera del alcance del TPO. -->
-                <form class="d-flex" role="search">
+                <form class="d-none d-lg-flex" role="search">
                     <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar" />
                     <button class="btn btn-outline-secondary" type="submit">Buscar</button>
                 </form>
-                <a class="btn btn-marron btn-sm" href="nots.html">Añadir apuntes</a>
+                <a class="btn btn-marron btn-sm d-none d-lg-inline-block" href="nots.html">+ Nuevo apunte</a>
                 <a href="perfil.html" aria-label="Mi perfil"><i class="bi bi-person-circle fs-3"></i></a>
             </div>
         </nav>
@@ -50,7 +50,7 @@
                             <li class="nav-item"><a class="nav-link active" aria-current="page" href="calendario.html"><i
                                         class="bi bi-calendar-check me-2"></i>Calendario</a></li>
                             <li class="nav-item"><a class="nav-link" href="clases.html"><i
-                                        class="bi bi-file-earmark-text me-2"></i>Mis clases</a></li>
+                                        class="bi bi-file-earmark-text me-2"></i>Mis clases y apuntes</a></li>
                             <li class="nav-item"><a class="nav-link" href="comunidad.html"><i
                                         class="bi bi-people me-2"></i>Comunidad</a></li>
                         </ul>

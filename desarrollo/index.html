@@ -17,18 +17,18 @@
   <header>
 
     <nav class="navbar bg-body-tertiary">
-      <div class="container-fluid d-flex justify-content-around">
+      <div class="container-fluid d-flex justify-content-between">
         <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hybridSidebar"
           aria-controls="hybridSidebar" aria-label="Abrir menú">
           <i class="bi bi-list fs-3"></i>
         </button>
         <a class="navbar-brand logo" href="index.html">Pimatoro</a>
         <!-- Buscador: es solo de interfaz (prototipo). La búsqueda real necesita un backend y quedó fuera del alcance del TPO. -->
-        <form class="d-flex" role="search">
+        <form class="d-none d-lg-flex" role="search">
           <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar" />
           <button class="btn btn-outline-secondary" type="submit">Buscar</button>
         </form>
-        <a class="btn btn-marron btn-sm" href="secciones/nots.html">Añadir apuntes</a>
+        <a class="btn btn-marron btn-sm d-none d-lg-inline-block" href="secciones/nots.html">+ Nuevo apunte</a>
         <a href="secciones/perfil.html" aria-label="Mi perfil"><i class="bi bi-person-circle fs-3"></i></a>
       </div>
     </nav>
@@ -50,7 +50,7 @@
               <li class="nav-item"><a class="nav-link" href="secciones/calendario.html"><i
                     class="bi bi-calendar-check me-2"></i>Calendario</a></li>
               <li class="nav-item"><a class="nav-link" href="secciones/clases.html"><i
-                    class="bi bi-file-earmark-text me-2"></i>Mis clases</a></li>
+                    class="bi bi-file-earmark-text me-2"></i>Mis clases y apuntes</a></li>
               <li class="nav-item"><a class="nav-link" href="secciones/comunidad.html"><i
                     class="bi bi-people me-2"></i>Comunidad</a></li>
             </ul>
@@ -63,7 +63,7 @@
         <div class="container-fluid py-5 px-4">
           <div class="row justify-content-between align-items-start">
             <div class="col">
-              <p class="fw-semibold font-monospace mb-0">Lunes 19 de Octubre</p>
+              <p class="small text-uppercase fw-bold text-secondary mb-0">Lunes 19 de Octubre</p>
               <h1 class="display-3 fw-bold">Buenos días, Leia</h1>
               <p class="text-secondary fs-6">
                 Tu semana está en marcha. Tenes una clase dentro de 1 hora.
@@ -71,12 +71,12 @@
             </div>
             <div class="col-auto text-end">
               <p class="small mb-0">SEM</p>
-              <p class="display-5 fw-bold mb-0">08</p>
+              <p class="display-5 fw-bold mb-0 logo">08</p>
             </div>
           </div>
         </div>
         <div class="container">
-          <div class="row align-items-center mt-0 p-4 g-3 mx-2 mx-lg-4 bg-secondary-subtle rounded-4">
+          <div class="row align-items-center mt-0 p-4 g-3 mx-2 mx-lg-4 bg-marron text-white rounded-4">
             <div class="col-12 col-lg-auto">
               <p class="mb-0">Ahora sigue</p>
               <h2 class="mb-0">10:30</h2>
@@ -88,7 +88,7 @@
               <p class="mb-0">Aula B-12 - Prof. Marta Salvatierra</p>
             </div>
             <div class="col-12 col-lg-auto">
-              <a class="btn btn-dark" href="secciones/nots.html">Abrir hoja de hoy <i class="bi bi-arrow-right"></i></a>
+              <a class="btn btn-amarillo" href="secciones/nots.html">Abrir hoja de hoy <i class="bi bi-arrow-right"></i></a>
             </div>
           </div>
         </div>
