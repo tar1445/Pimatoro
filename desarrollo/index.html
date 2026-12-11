@@ -22,7 +22,7 @@
           aria-controls="hybridSidebar" aria-label="Abrir menú">
           <i class="bi bi-list fs-3"></i>
         </button>
-        <a class="navbar-brand" href="index.html">Pimatoro</a>
+        <a class="navbar-brand logo" href="index.html">Pimatoro</a>
         <!-- Buscador: es solo de interfaz (prototipo). La búsqueda real necesita un backend y quedó fuera del alcance del TPO. -->
         <form class="d-flex" role="search">
           <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar" />
@@ -95,9 +95,15 @@
       </section>
 
       <section id="apuntes">
-        <div class="container py-3">
-          <div class="text-start ms-4 mb-2 mt-3">
-            <h2 class="fs-1 fw-bold">Apuntes recientes</h2>
+        <div class="container pt-5 pb-3">
+          <div class="row align-items-end">
+            <div class="col">
+              <p class="small text-uppercase fw-bold text-secondary mb-0">Continuá donde lo dejaste</p>
+              <h2 class="mb-0">Apuntes recientes</h2>
+            </div>
+            <div class="col-auto">
+              <a href="secciones/clases.html" class="text-secondary fw-semibold text-decoration-none">Ver todos <i class="bi bi-arrow-right"></i></a>
+            </div>
           </div>
         </div>
         <div class="container">
@@ -132,9 +138,107 @@
           </div>
         </div>
       </section>
+      <section id="por-clase">
+        <div class="container pt-5 pb-3">
+          <div class="row align-items-end mb-3">
+            <div class="col">
+              <p class="small text-uppercase fw-bold text-secondary mb-0">Tu biblioteca</p>
+              <h2 class="mb-0">Apuntes por clase</h2>
+            </div>
+            <div class="col-auto">
+              <a href="secciones/clases.html" class="text-secondary fw-semibold text-decoration-none">+ Añadir materia</a>
+            </div>
+          </div>
+          <div class="list-group">
+            <a href="secciones/clases.html" class="list-group-item list-group-item-action p-3">
+              <div class="row align-items-center">
+                <div class="col-auto">
+                  <span class="inicial bg-primary-subtle">H</span>
+                </div>
+                <div class="col">
+                  <h3 class="h5 mb-0">Historia del Diseño</h3>
+                  <p class="small text-secondary mb-0">HD-204 · Prof. M. Salvatierra</p>
+                </div>
+                <div class="col-auto d-none d-lg-block">
+                  <p class="small fw-semibold mb-0">12</p>
+                  <p class="small text-secondary mb-0">apuntes</p>
+                </div>
+                <div class="col-auto d-none d-md-block">
+                  <p class="small fw-semibold mb-0">Mañana · 09:00</p>
+                  <p class="small text-secondary mb-0">próxima clase</p>
+                </div>
+                <div class="col-auto">
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+            </a>
+            <a href="secciones/clases.html" class="list-group-item list-group-item-action p-3">
+              <div class="row align-items-center">
+                <div class="col-auto">
+                  <span class="inicial bg-warning-subtle">M</span>
+                </div>
+                <div class="col">
+                  <h3 class="h5 mb-0">Materiales II</h3>
+                  <p class="small text-secondary mb-0">MAT-220 · Prof. A. Villalba</p>
+                </div>
+                <div class="col-auto d-none d-lg-block">
+                  <p class="small fw-semibold mb-0">9</p>
+                  <p class="small text-secondary mb-0">apuntes</p>
+                </div>
+                <div class="col-auto d-none d-md-block">
+                  <p class="small fw-semibold mb-0">Jueves · 11:30</p>
+                  <p class="small text-secondary mb-0">próxima clase</p>
+                </div>
+                <div class="col-auto">
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+            </a>
+            <a href="secciones/clases.html" class="list-group-item list-group-item-action p-3">
+              <div class="row align-items-center">
+                <div class="col-auto">
+                  <span class="inicial bg-dark text-white">E</span>
+                </div>
+                <div class="col">
+                  <h3 class="h5 mb-0">Ergonomía</h3>
+                  <p class="small text-secondary mb-0">ERG-301 · Prof. C. Moreno</p>
+                </div>
+                <div class="col-auto d-none d-lg-block">
+                  <p class="small fw-semibold mb-0">7</p>
+                  <p class="small text-secondary mb-0">apuntes</p>
+                </div>
+                <div class="col-auto d-none d-md-block">
+                  <p class="small fw-semibold mb-0">Viernes · 10:00</p>
+                  <p class="small text-secondary mb-0">próxima clase</p>
+                </div>
+                <div class="col-auto">
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="comunidad" class="pt-4 pb-5">
+        <div class="container">
+          <div class="row g-3 align-items-center bg-primary-subtle rounded-4 p-3 mx-0">
+            <div class="col-12 col-md-auto">
+              <span class="avatar rounded-circle bg-white border">AM</span>
+              <span class="avatar rounded-circle bg-white border">JR</span>
+              <span class="avatar rounded-circle bg-white border">+8</span>
+            </div>
+            <div class="col-12 col-md">
+              <p class="small text-uppercase fw-bold text-secondary mb-1">De tu círculo</p>
+              <p class="logo h4 mb-0">8 amistades compartieron apuntes esta semana</p>
+            </div>
+            <div class="col-12 col-md-auto">
+              <a href="secciones/comunidad.html" class="btn btn-light">Ir a comunidad <i class="bi bi-arrow-right ms-2"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
-
   <script src="./assets/js/bootstrap.bundle.min.js"></script>
 </body>
 
