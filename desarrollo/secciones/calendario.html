@@ -62,6 +62,116 @@
 
             <!-- CONTENIDO: en cada copia, reemplazar por el contenido de la página -->
             <section class="container-fluid py-5 px-4">
+                <div class="row align-items-end mb-4">
+                    <div class="col">
+                        <p class="small text-uppercase fw-bold text-secondary mb-0">Semana 08</p>
+                        <h1>Tu calendario</h1>
+                        <p class="text-secondary mb-0">19 — 23 de octubre de 2026</p>
+                    </div>
+                    <div class="col-auto">
+                        <button type="button" class="btn btn-marron">+ Añadir clase</button>
+                    </div>
+                </div>
+                <h2 class="visually-hidden">Horario de la semana</h2>
+                <div class="table-responsive">
+                    <table class="table table-bordered bg-white align-middle">
+                        <thead>
+                        <tr>
+                            <th scope="col">Hora</th>
+                            <th scope="col" class="table-primary">Lun 19</th>
+                            <th scope="col">Mar 20</th>
+                            <th scope="col">Mié 21</th>
+                            <th scope="col">Jue 22</th>
+                            <th scope="col">Vie 23</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <!-- rowspan="2": la clase dura 2 horas y ocupa 2 filas. En la fila de abajo no se pone esa celda. -->
+                        <tr>
+                            <th scope="row">09:00</th>
+                            <td rowspan="2" class="table-primary align-top">
+                                <p class="small mb-0">09:00 – 11:00</p>
+                                <h3 class="h6 mb-0">Historia del Diseño</h3>
+                                <p class="small mb-0">Aula B-12</p>
+                            </td>
+                            <td></td>
+                            <td rowspan="2" class="table-secondary align-top">
+                                <p class="small mb-0">09:00 – 11:00</p>
+                                <h3 class="h6 mb-0">Ergonomía</h3>
+                                <p class="small mb-0">Aula C-03</p>
+                            </td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">10:00</th>
+                            <!-- Lunes y miércoles no van: los ocupan las clases de arriba -->
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">11:00</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td rowspan="2" class="table-warning align-top">
+                                <p class="small mb-0">11:00 – 13:00</p>
+                                <h3 class="h6 mb-0">Materiales II</h3>
+                                <p class="small mb-0">Taller 2</p>
+                            </td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">12:00</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">13:00</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">14:00</th>
+                            <td></td>
+                            <td></td>
+                            <td rowspan="2" class="table-primary align-top">
+                                <p class="small mb-0">14:00 – 16:00</p>
+                                <h3 class="h6 mb-0">Historia del Diseño</h3>
+                                <p class="small mb-0">Aula B-12</p>
+                            </td>
+                            <td></td>
+                            <td rowspan="2" class="table-secondary align-top">
+                                <p class="small mb-0">14:00 – 16:00</p>
+                                <h3 class="h6 mb-0">Ergonomía</h3>
+                                <p class="small mb-0">Aula C-03</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row">15:00</th>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    </div>
+
+                <div class="row align-items-center bg-amarillo rounded-4 p-3 mx-0 mt-4">
+                    <div class="col-auto">
+                        <i class="bi bi-calendar-check fs-3"></i>
+                    </div>
+                    <div class="col">
+                        <h2 class="h5 mb-0">Tu próxima hoja ya está preparada</h2>
+                        <p class="text-secondary mb-0">La nota para “Historia del Diseño” se creará automáticamente 15 minutos antes de la clase.</p>
+                    </div>
+                </div>
             </section>
 
 

@@ -28,6 +28,10 @@ h1, h2, h3 {
   background-color: var(--marron);
 }
 
+.bg-amarillo {
+  background-color: var(--amarillo);
+}
+
 .btn-amarillo,
 .btn-amarillo:hover {
   background-color: var(--amarillo);
@@ -65,4 +69,9 @@ h1, h2, h3 {
 .nav-pills .nav-link.active {
   background-color: #e7f0ff;
   color: #212529;
+}
+
+.btn-marron:disabled {
+  background-color: var(--marron);
+  color: white;
 }
