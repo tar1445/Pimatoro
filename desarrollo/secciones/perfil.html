@@ -18,7 +18,7 @@
 
         <nav class="navbar bg-body-tertiary">
             <div class="container-fluid d-flex justify-content-between">
-                <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hybridSidebar"
+                <button class="btn d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hybridSidebar"
                     aria-controls="hybridSidebar" aria-label="Abrir menú">
                     <i class="bi bi-list fs-3"></i>
                 </button>
@@ -29,7 +29,7 @@
                     <button class="btn btn-outline-secondary" type="submit">Buscar</button>
                 </form>
                 <a class="btn btn-marron btn-sm d-none d-lg-inline-block" href="nota.html">+ Nuevo apunte</a>
-                <a href="perfil.html" aria-label="Mi perfil"><i class="bi bi-person-circle fs-3"></i></a>
+                <a href="perfil.html" aria-label="Mi perfil" class="text-dark text-decoration-none"><span class="avatar rounded-circle bg-amarillo fw-bold">LC</span></a>
             </div>
         </nav>
     </header>
@@ -37,31 +37,189 @@
     <main class="d-flex">
         <aside id="barra-lateral">
             <div class="d-flex" style="min-height: 100vh">
-                <nav class="offcanvas-lg offcanvas-start d-lg-flex flex-column flex-shrink-0 bg-body border-end"
-                    style="width: 260px" tabindex="-1" id="hybridSidebar" aria-labelledby="hybridSidebarLabel">
-                    <div class="offcanvas-header border-bottom d-lg-none">
+                <nav class="barra offcanvas-md offcanvas-start d-md-flex flex-column flex-shrink-0 bg-body border-end"
+                    tabindex="-1" id="hybridSidebar" aria-label="Menú principal">
+                    <div class="offcanvas-header border-bottom d-md-none">
                         <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
-                            data-bs-target="#hybridSidebar" aria-label="Close"></button>
+                            data-bs-target="#hybridSidebar" aria-label="Cerrar menú"></button>
                     </div>
-                    <div class="offcanvas-body d-lg-flex flex-column p-3">
+                    <div class="offcanvas-body d-md-flex flex-column p-3">
                         <ul class="nav nav-pills flex-column mb-auto">
-                            <li class="nav-item"><a class="nav-link" href="../index.html"><i
-                                        class="bi bi-house-door me-2"></i>Inicio</a></li>
-                            <li class="nav-item"><a class="nav-link" href="calendario.html"><i
-                                        class="bi bi-calendar-check me-2"></i>Calendario</a></li>
-                            <li class="nav-item"><a class="nav-link" href="clases.html"><i
-                                        class="bi bi-file-earmark-text me-2"></i>Mis clases y apuntes</a></li>
-                            <li class="nav-item"><a class="nav-link" href="comunidad.html"><i
-                                        class="bi bi-people me-2"></i>Comunidad</a></li>
+                            <li class="nav-item"><a class="nav-link text-md-center text-lg-start" href="../index.html" title="Inicio"><i
+                                        class="bi bi-house-door me-2 me-md-0 me-lg-2"></i><span class="d-md-none d-lg-inline">Inicio</span></a></li>
+                            <li class="nav-item"><a class="nav-link text-md-center text-lg-start" href="calendario.html" title="Calendario"><i
+                                        class="bi bi-calendar-check me-2 me-md-0 me-lg-2"></i><span class="d-md-none d-lg-inline">Calendario</span></a></li>
+                            <li class="nav-item"><a class="nav-link text-md-center text-lg-start" href="clases.html" title="Mis clases y apuntes"><i
+                                        class="bi bi-file-earmark-text me-2 me-md-0 me-lg-2"></i><span class="d-md-none d-lg-inline">Mis clases y apuntes</span></a></li>
+                            <li class="nav-item"><a class="nav-link text-md-center text-lg-start" href="comunidad.html" title="Comunidad"><i
+                                        class="bi bi-people me-2 me-md-0 me-lg-2"></i><span class="d-md-none d-lg-inline">Comunidad</span></a></li>
                         </ul>
+                        <a href="perfil.html" class="border-top pt-3 text-md-center text-lg-start text-dark text-decoration-none" title="Mi perfil">
+                            <span class="avatar rounded-circle bg-amarillo fw-bold">LC</span>
+                            <span class="d-md-none d-lg-inline ms-2 small fw-semibold">Leia Campos</span>
+                        </a>
                     </div>
-                </nav>
-            </div>
+                </nav>            </div>
         </aside>
         <div class="flex-grow-1">
 
-            <!-- CONTENIDO: en cada copia, reemplazar por el contenido de la página -->
             <section class="container-fluid py-5 px-4">
+
+                <div class="row g-4 align-items-center mb-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="row g-4 align-items-center">
+                            <div class="col-12 col-md-auto">
+                                <span class="avatar-grande rounded-circle bg-marron text-white">LC</span>
+                            </div>
+                            <div class="col">
+                                <p class="small text-uppercase fw-bold text-secondary mb-0">Perfil universitario</p>
+                                <h1 class="display-4 mb-0">Leia Campos</h1>
+                                <p class="fs-5 text-secondary">@leiac</p>
+                                <div class="row g-3">
+                                    <div class="col-4">
+                                        <p class="texto-mini text-uppercase text-secondary mb-0">Carrera</p>
+                                        <p class="texto-chico fw-semibold mb-0">Diseño Industrial</p>
+                                    </div>
+                                    <div class="col-4">
+                                        <p class="texto-mini text-uppercase text-secondary mb-0">Universidad</p>
+                                        <p class="texto-chico fw-semibold mb-0">UADE</p>
+                                    </div>
+                                    <div class="col-4">
+                                        <p class="texto-mini text-uppercase text-secondary mb-0">Apuntes</p>
+                                        <p class="texto-chico fw-semibold mb-0">128 documentos</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="card rounded-0 borde-marron bg-white p-4">
+                            <p class="texto-mini text-uppercase fw-bold mb-0">Guía de apuntes</p>
+                            <h2 class="h3 mb-3">Leia Campos</h2>
+                            <div class="list-group list-group-flush">
+                                <a href="clases.html" class="list-group-item list-group-item-action d-flex justify-content-between px-0 py-3 texto-chico bg-transparent text-dark">Ver todos los apuntes <i class="bi bi-arrow-right"></i></a>
+                                <a href="clases.html" class="list-group-item list-group-item-action d-flex justify-content-between px-0 py-3 texto-chico bg-transparent text-dark">Ver materias cursadas <i class="bi bi-arrow-right"></i></a>
+                                <a href="comunidad.html" class="list-group-item list-group-item-action d-flex justify-content-between px-0 py-3 texto-chico bg-transparent text-dark">Ver amigos <i class="bi bi-arrow-right"></i></a>
+                                <a href="login.html" class="list-group-item list-group-item-action d-flex justify-content-between px-0 py-3 texto-chico bg-transparent text-dark">Gestionar cuenta <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-5">
+                    <div class="col-12 col-md-6">
+                        <!-- Añadir a amigos y enviar mensaje: solo interfaz (prototipo). Necesitan un backend. -->
+                        <button type="button" class="btn bg-primary-subtle fw-semibold w-100 py-2"><i class="bi bi-people me-2"></i>Añadir a amigos</button>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <button type="button" class="btn btn-marron fw-semibold w-100 py-2">Enviar mensaje</button>
+                    </div>
+                </div>
+
+                <div class="row align-items-center g-3 mb-3">
+                    <div class="col-auto">
+                        <span class="inicial rounded-circle bg-primary-subtle fs-5">26</span>
+                    </div>
+                    <div class="col">
+                        <h2 class="mb-0">Cursando ahora</h2>
+                        <p class="small text-secondary mb-0">Materias y apuntes del curso actual</p>
+                    </div>
+                </div>
+                <div class="row g-4 mb-5">
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <article class="card h-100">
+                            <div class="bg-primary-subtle rounded-top py-1"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <p class="col small text-uppercase text-secondary">Público</p>
+                                    <i class="col-auto bi bi-file-earmark-text fs-3 text-secondary"></i>
+                                </div>
+                                <h3 class="mt-3 mb-0">Historia del Diseño</h3>
+                                <p class="small text-secondary">Últ. modif. Clase 7 (24/10)</p>
+                                <a href="nota.html" class="fw-semibold text-dark text-decoration-none">Abrir <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <article class="card h-100">
+                            <div class="bg-warning-subtle rounded-top py-1"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <p class="col small text-uppercase text-secondary">Público</p>
+                                    <i class="col-auto bi bi-file-earmark-text fs-3 text-secondary"></i>
+                                </div>
+                                <h3 class="mt-3 mb-0">Materiales II</h3>
+                                <p class="small text-secondary">Últ. modif. Clase 7 (24/10)</p>
+                                <a href="nota.html" class="fw-semibold text-dark text-decoration-none">Abrir <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <article class="card h-100">
+                            <div class="bg-marron rounded-top py-1"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <p class="col small text-uppercase text-secondary">Privado</p>
+                                    <i class="col-auto bi bi-file-earmark-text fs-3 text-secondary"></i>
+                                </div>
+                                <h3 class="mt-3 mb-0">Ergonomía</h3>
+                                <p class="small text-secondary">Enviá solicitud para ver</p>
+                                <a href="nota.html" class="fw-semibold text-dark text-decoration-none">Abrir <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="row align-items-center g-3 mb-3">
+                    <div class="col-auto">
+                        <span class="inicial rounded-circle bg-white border fs-5"><i class="bi bi-file-earmark-text"></i></span>
+                    </div>
+                    <div class="col">
+                        <h2 class="mb-0">Años anteriores</h2>
+                        <p class="small text-secondary mb-0">Archivo de materias cursadas</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <div class="row">
+                                    <p class="col small text-uppercase text-secondary">Archivado</p>
+                                    <i class="col-auto bi bi-file-earmark-text fs-3 text-secondary"></i>
+                                </div>
+                                <h3 class="mt-3 mb-0">Diseño de Producto III</h3>
+                                <p class="small text-secondary">Últ. modif. Clase 7 (24/10)</p>
+                                <a href="clases.html" class="fw-semibold text-dark text-decoration-none">Ver curso <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <div class="row">
+                                    <p class="col small text-uppercase text-secondary">Archivado</p>
+                                    <i class="col-auto bi bi-file-earmark-text fs-3 text-secondary"></i>
+                                </div>
+                                <h3 class="mt-3 mb-0">Materiales I</h3>
+                                <p class="small text-secondary">Últ. modif. Clase 7 (24/10)</p>
+                                <a href="clases.html" class="fw-semibold text-dark text-decoration-none">Ver curso <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <div class="row">
+                                    <p class="col small text-uppercase text-secondary">Archivado</p>
+                                    <i class="col-auto bi bi-file-earmark-text fs-3 text-secondary"></i>
+                                </div>
+                                <h3 class="mt-3 mb-0">Fundamentos del Diseño</h3>
+                                <p class="small text-secondary">Enviá solicitud para ver</p>
+                                <a href="clases.html" class="fw-semibold text-dark text-decoration-none">Ver curso <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
             </section>
 
 

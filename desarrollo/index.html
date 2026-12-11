@@ -18,7 +18,7 @@
 
     <nav class="navbar bg-body-tertiary">
       <div class="container-fluid d-flex justify-content-between">
-        <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hybridSidebar"
+        <button class="btn d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hybridSidebar"
           aria-controls="hybridSidebar" aria-label="Abrir menú">
           <i class="bi bi-list fs-3"></i>
         </button>
@@ -29,7 +29,7 @@
           <button class="btn btn-outline-secondary" type="submit">Buscar</button>
         </form>
         <a class="btn btn-marron btn-sm d-none d-lg-inline-block" href="secciones/nota.html">+ Nuevo apunte</a>
-        <a href="secciones/perfil.html" aria-label="Mi perfil"><i class="bi bi-person-circle fs-3"></i></a>
+        <a href="secciones/perfil.html" aria-label="Mi perfil" class="text-dark text-decoration-none"><span class="avatar rounded-circle bg-amarillo fw-bold">LC</span></a>
       </div>
     </nav>
   </header>
@@ -37,23 +37,27 @@
   <main class="d-flex">
     <aside id="barra-lateral">
       <div class="d-flex" style="min-height: 100vh">
-        <nav class="offcanvas-lg offcanvas-start d-lg-flex flex-column flex-shrink-0 bg-body border-end"
-          style="width: 260px" tabindex="-1" id="hybridSidebar" aria-labelledby="hybridSidebarLabel">
-          <div class="offcanvas-header border-bottom d-lg-none">
+        <nav class="barra offcanvas-md offcanvas-start d-md-flex flex-column flex-shrink-0 bg-body border-end"
+          tabindex="-1" id="hybridSidebar" aria-label="Menú principal">
+          <div class="offcanvas-header border-bottom d-md-none">
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#hybridSidebar"
-              aria-label="Close"></button>
+              aria-label="Cerrar menú"></button>
           </div>
-          <div class="offcanvas-body d-lg-flex flex-column p-3">
+          <div class="offcanvas-body d-md-flex flex-column p-3">
             <ul class="nav nav-pills flex-column mb-auto">
-              <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html"><i
-                    class="bi bi-house-door me-2"></i>Inicio</a></li>
-              <li class="nav-item"><a class="nav-link" href="secciones/calendario.html"><i
-                    class="bi bi-calendar-check me-2"></i>Calendario</a></li>
-              <li class="nav-item"><a class="nav-link" href="secciones/clases.html"><i
-                    class="bi bi-file-earmark-text me-2"></i>Mis clases y apuntes</a></li>
-              <li class="nav-item"><a class="nav-link" href="secciones/comunidad.html"><i
-                    class="bi bi-people me-2"></i>Comunidad</a></li>
+              <li class="nav-item"><a class="nav-link active text-md-center text-lg-start" aria-current="page" href="index.html" title="Inicio"><i
+                    class="bi bi-house-door me-2 me-md-0 me-lg-2"></i><span class="d-md-none d-lg-inline">Inicio</span></a></li>
+              <li class="nav-item"><a class="nav-link text-md-center text-lg-start" href="secciones/calendario.html" title="Calendario"><i
+                    class="bi bi-calendar-check me-2 me-md-0 me-lg-2"></i><span class="d-md-none d-lg-inline">Calendario</span></a></li>
+              <li class="nav-item"><a class="nav-link text-md-center text-lg-start" href="secciones/clases.html" title="Mis clases y apuntes"><i
+                    class="bi bi-file-earmark-text me-2 me-md-0 me-lg-2"></i><span class="d-md-none d-lg-inline">Mis clases y apuntes</span></a></li>
+              <li class="nav-item"><a class="nav-link text-md-center text-lg-start" href="secciones/comunidad.html" title="Comunidad"><i
+                    class="bi bi-people me-2 me-md-0 me-lg-2"></i><span class="d-md-none d-lg-inline">Comunidad</span></a></li>
             </ul>
+            <a href="secciones/perfil.html" class="border-top pt-3 text-md-center text-lg-start text-dark text-decoration-none" title="Mi perfil">
+              <span class="avatar rounded-circle bg-amarillo fw-bold">LC</span>
+              <span class="d-md-none d-lg-inline ms-2 small fw-semibold">Leia Campos</span>
+            </a>
           </div>
         </nav>
       </div>
@@ -197,7 +201,7 @@
             <a href="secciones/clases.html" class="list-group-item list-group-item-action p-3">
               <div class="row align-items-center">
                 <div class="col-auto">
-                  <span class="inicial bg-dark text-white">E</span>
+                  <span class="inicial bg-marron text-white">E</span>
                 </div>
                 <div class="col">
                   <h3 class="h5 mb-0">Ergonomía</h3>
