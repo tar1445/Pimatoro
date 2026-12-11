@@ -1,0 +1,20 @@
+:root {
+  --indigo: #6d5bd0;
+  --marron: #4b3d32;
+  --amarillo: #fff5b7;
+  --papel: #FFFDF5;
+}
+
+body {
+  background-color: var(--papel);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'DM Serif Display', serif;
+}
+
+.btn-marron {
+  background-color: var(--marron);
+  color: white;
+}

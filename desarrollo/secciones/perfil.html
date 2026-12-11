@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pimatoro - Mi perfil</title>
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid d-flex justify-content-around">
+                <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#hybridSidebar"
+                    aria-controls="hybridSidebar" aria-label="Abrir menú">
+                    <i class="bi bi-list fs-3"></i>
+                </button>
+                <a class="navbar-brand" href="../index.html">Pimatoro</a>
+                <!-- Buscador: es solo de interfaz (prototipo). La búsqueda real necesita un backend y quedó fuera del alcance del TPO. -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar" />
+                    <button class="btn btn-outline-secondary" type="submit">Buscar</button>
+                </form>
+                <a class="btn btn-marron btn-sm" href="nots.html">Añadir apuntes</a>
+                <a href="perfil.html" aria-label="Mi perfil"><i class="bi bi-person-circle fs-3"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="d-flex">
+        <aside id="barra-lateral">
+            <div class="d-flex" style="min-height: 100vh">
+                <nav class="offcanvas-lg offcanvas-start d-lg-flex flex-column flex-shrink-0 bg-body border-end"
+                    style="width: 260px" tabindex="-1" id="hybridSidebar" aria-labelledby="hybridSidebarLabel">
+                    <div class="offcanvas-header border-bottom d-lg-none">
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                            data-bs-target="#hybridSidebar" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body d-lg-flex flex-column p-3">
+                        <ul class="nav nav-pills flex-column mb-auto">
+                            <li class="nav-item"><a class="nav-link" href="../index.html"><i
+                                        class="bi bi-house-door me-2"></i>Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="calendario.html"><i
+                                        class="bi bi-calendar-check me-2"></i>Calendario</a></li>
+                            <li class="nav-item"><a class="nav-link" href="clases.html"><i
+                                        class="bi bi-file-earmark-text me-2"></i>Mis clases</a></li>
+                            <li class="nav-item"><a class="nav-link" href="comunidad.html"><i
+                                        class="bi bi-people me-2"></i>Comunidad</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </aside>
+        <div class="flex-grow-1">
+
+            <!-- CONTENIDO: en cada copia, reemplazar por el contenido de la página -->
+            <section class="container-fluid py-5 px-4">
+            </section>
+
+
+
+        </div>
+    </main>
+
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
