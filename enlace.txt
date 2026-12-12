@@ -1,0 +1,8 @@
+Prototipo en Figma:
+https://www.figma.com/make/RpHMZ9xUFpPksaKzawijZl/Apuntes-Universitarios-y-Calendario
+
+Repositorio en GitHub:
+https://github.com/tar1445/Pimatoro
+
+Sitio online:
+https://tar1445.github.io/Pimatoro/desarrollo/
