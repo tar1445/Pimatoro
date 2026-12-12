@@ -1,8 +1,8 @@
 /* EQUIPO */
 
 Pilar Pasos
-Rol: COMPLETAR
-Responsabilidades: COMPLETAR
+Rol: Investigación UX
+Responsabilidades: investigación del problema y primeras fases del proyecto
 
 Rocío Penalva
 Rol: Desarrollo frontend y estilos
