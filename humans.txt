@@ -1,24 +1,14 @@
-/* EQUIPO */
-
-Pilar Pasos
-Rol: COMPLETAR (ej: UX Researcher)
-Responsabilidades: COMPLETAR
-
 Rocío Penalva
-Rol: COMPLETAR (ej: Frontend Developer)
-Responsabilidades: COMPLETAR
+Rol: Desarrollo frontend y estilos
+Responsabilidades: hoja de estilos (paleta y tipografías), header y barra lateral según el Figma, secciones del inicio, login, calendario, comunidad y perfil
 
 Tomás Rodriguez
-Rol: COMPLETAR (ej: UI Designer)
-Responsabilidades: COMPLETAR
+Rol: Desarrollo frontend
+Responsabilidades: estructura base del sitio (inicio, header y barra lateral con Bootstrap), plantilla de páginas, mis clases y apuntes, y página de apunte
 
 Martina Rolón
-Rol: COMPLETAR (ej: QA / Documentación)
-Responsabilidades: COMPLETAR
+Rol: Investigación UX
+Responsabilidades: investigación del problema y primeras fases del proyecto
 
-/* PROYECTO */
-
-Nombre: Pimatoro
-Materia: Diseño y Desarrollo Web - UADE
-Año: 2026
-Tecnologías: HTML5, CSS3, Bootstrap 5.3.8, JavaScript
+Pilar Pasos
+Te lo dejo a vos ro...
