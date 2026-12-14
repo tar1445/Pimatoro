@@ -7,10 +7,12 @@ Responsabilidades: investigación del problema y primeras fases del proyecto
 Rocío Penalva
 Rol: Desarrollo frontend y estilos
 Responsabilidades: hoja de estilos (paleta y tipografías), header y barra lateral según el Figma, secciones del inicio, login, calendario, comunidad y perfil
+Contacto: rpenalva@uade.edu.ar
 
 Tomás Rodriguez
 Rol: Desarrollo frontend
 Responsabilidades: estructura base del sitio (inicio, header y barra lateral con Bootstrap), mis clases y apuntes, y página de apunte
+Contacto: tomasanrodriguez@uade.edu.ar
 
 Martina Rolón
 Rol: Investigación UX
